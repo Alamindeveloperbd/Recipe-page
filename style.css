@@ -1,0 +1,153 @@
+:root{
+  --White: hsl(0, 0%, 100%);
+
+--Stone100: hsl(30, 54%, 90%);
+--Stone150: hsl(30, 18%, 87%);
+--Stone600: hsl(30, 10%, 34%);
+--Stone900: hsl(24, 5%, 18%);
+
+--Brown800: hsl(14, 45%, 36%);
+
+--Rose800: hsl(332, 51%, 32%);
+--Rose50: hsl(330, 100%, 98%);
+}
+*,::after,::before{
+  margin:0px;
+  padding:0px;
+  box-sizing: border-box;
+}
+img{
+  width:100%;
+  height:auto;
+}
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Outfit", sans-serif;
+  Font-size : 16px;
+  background:var(--Stone150);
+}
+h1, h2, h3{
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+}
+.container{
+  max-width: 48rem;
+  padding: 30px;
+  background:var(--White);
+  margin-top: 5rem;
+  border-radius: 10px;
+}
+.container ul{
+  padding-left: 25px;
+}
+/* header */
+.header {
+  padding:25px;
+}
+.header img{
+  width:100%;
+  border-radius: 10px;
+}
+.header h1{
+  padding:10px;
+}
+.header p{
+  color:var(--Stone600);
+}
+/* preparation */
+
+.preparation{
+  background:var(--Rose50);
+  padding:30px;
+}
+
+.preparation h3{
+  color:var(--Rose800);
+  padding-bottom: 10px;
+}
+
+.preparation ul{
+  padding-left:30px;
+}
+.preparation ul span{
+  font-weight: 600;
+  line-height: 2em;
+}
+.preparation li::marker{
+  color:var(--Brown800);
+}
+/* ingradiant */
+
+.ingradiant{
+margin:20px auto;
+padding:15px;
+border-bottom: 1px solid var(--Stone600);
+}
+.ingradiant h2{
+  color:var(--Brown800);
+  padding-bottom: 15px;
+}
+.ingradiant li::marker{
+  color:var(--Brown800);
+  line-height: 3em;
+  font-size: 1.2em;
+}
+
+/* instraction */
+
+.instraction{
+margin:20px auto;
+border-bottom: 1px solid #000;
+}
+.instraction ul{
+  padding-bottom: 30px;
+}
+.instraction h2{
+  margin-bottom: 10px;
+  color:var(--Brown800);
+}
+.instraction li::marker{
+  font-weight: bold;
+  color:var(--Brown800);
+}
+.instraction li{
+  line-height: 2em;
+  list-style: decimal;
+}
+
+/* Nutrition */
+
+.nutrition h2{
+  color: var(--Brown800);
+  margin-bottom: 10px;
+}
+
+.nutrition p{
+  margin-bottom: 15px;
+  color: var(--Stone600);
+}
+
+.row{
+  display: flex;
+  padding:10px;
+  border-bottom: 1px solid var(--Stone150);
+  margin-left: 20px;
+  gap:5px;
+}
+.row span{
+  display:flex;
+  width:45%;
+}
+.row .value{
+  display:flex;
+  width:55%;
+  font-weight: 600;
+  color:var(--Brown800);
+}
+.nutrition_measur .row:last-child{
+  border-bottom: none;
+}
+
+
